@@ -1,0 +1,40 @@
+:root {
+  --bg-color: #0f1012;
+  --panel-bg: #1c1e22;
+  --primary-color: #ff3b3b; /* Citroen Red */
+  --secondary-color: #ffaa00;
+  --text-main: #ffffff;
+  --text-muted: #888c94;
+  --border-color: #2a2d34;
+  --glow-shadow: 0 0 15px rgba(255, 59, 59, 0.4);
+  
+  --font-main: 'Inter', system-ui, sans-serif;
+  --font-digital: 'Roboto Mono', monospace;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  font-family: var(--font-main);
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden; /* Behave like a native app */
+}
+
+#root {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+h1, h2, h3, p {
+  margin: 0;
+}
+
+/* Utilities */
+.digital-text {
+  font-family: var(--font-digital);
+  letter-spacing: 1px;
+}
